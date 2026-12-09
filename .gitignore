@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Android generated files
+android_app/.gradle/
+android_app/app/build/
+android_app/build/
+android_app/local.properties
+
+# Large AI models
+models/whisper_small/model.bin
+models/whisper_base/model.bin
+
+# Certificates and private keys
+certificates/
+certs/
+test_certs/
+*.pem
+*.key
+*.p12
+*.jks

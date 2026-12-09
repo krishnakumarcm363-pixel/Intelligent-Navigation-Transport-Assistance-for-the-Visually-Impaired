@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Smart Navigation</string>
+    <string name="status_discovering">Searching for Smart Navigation Server...</string>
+    <string name="status_connected">Connected to Navigation System at %1$s</string>
+    <string name="status_disconnected">Disconnected. Retrying auto-discovery...</string>
+    <string name="status_gps_active">GPS Active: Lat %1$.5f, Lon %2$.5f (±%3$.1fm)</string>
+    <string name="status_gps_waiting">Waiting for GPS Satellite Lock...</string>
+    <string name="btn_speak_destination">Speak Destination</string>
+    <string name="btn_speak_destination_desc">Double tap to record and send your destination to the bus navigation system.</string>
+    <string name="btn_recording">Listening... Release or tap to send</string>
+    <string name="btn_recording_desc">Microphone is currently recording. Tap to finish and submit destination.</string>
+    <string name="btn_retry_discovery">Retry Discovery</string>
+    <string name="server_url_label">Server Address</string>
+    <string name="manual_ip_hint">Enter Server IP (optional debug fallback)</string>
+    <string name="channel_name">Smart Navigation Tracker</string>
+    <string name="channel_desc">Maintains real-time GPS streaming to laptop navigation server.</string>
+    <string name="notification_text">Smart Navigation is streaming GPS &amp; ready for voice input.</string>
+</resources>

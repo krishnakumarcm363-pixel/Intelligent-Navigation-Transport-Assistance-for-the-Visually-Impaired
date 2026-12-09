@@ -1,0 +1,16 @@
+# Core Machine Learning & Vision
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+easyocr>=1.7.0
+numpy>=1.24.0
+Pillow>=9.5.0
+
+# Speech & Audio
+pyttsx3>=2.90
+pypiwin32>=223; sys_platform == 'win32'
+
+# Utilities & Scientific
+scipy>=1.10.0
+matplotlib>=3.7.0
